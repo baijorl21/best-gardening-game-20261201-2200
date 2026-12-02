@@ -60,7 +60,7 @@ function applyTool(i) {
   } else if (tool === 'harvest') {
     if (p.crop >= 0 && p.stage >= 3) {
       harvest[p.crop]++; totalHarvested++; coins += CROPS[p.crop].price;
-      msg = `Harvested ${CROPS[p.crop].name}! +${CROPS[p.crop].price} coins.`;
+      msg = `Harvested ${CROPS[p.crop].name}! +${CROPS[p.crop].price} coins. The bed is free to replant.`;
       p.crop = -1; p.stage = 0; p.age = 0;
     } else msg = 'Nothing ripe there yet. Wait for stage 4.';
   }
